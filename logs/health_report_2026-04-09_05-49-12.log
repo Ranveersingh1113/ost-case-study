@@ -1,0 +1,84 @@
+===== CPU and Memory Usage =====
+Timestamp: Thu Apr  9 05:49:12 UTC 2026
+CPU Load (1, 5, 15 min):  0.09, 0.25, 0.12
+Memory Usage:
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       971Mi       5.9Gi       3.5Mi       702Mi       6.4Gi
+Swap:          2.0Gi          0B       2.0Gi
+Top Processes by Memory Usage:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+ricky        328 22.4  6.0 13283664 469776 ?     Sl   05:45   0:48 clawdbot-gateway
+ricky        302  0.1  0.7 1012256 54908 ?       Ssl  05:45   0:00 clawdbot
+root         238  0.0  0.2 107024 22528 ?        Ssl  05:45   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          45  0.1  0.2  50360 16632 ?        S<s  05:45   0:00 /usr/lib/systemd/systemd-journald
+root         198  0.0  0.1 1830352 13056 ?       Ssl  05:45   0:00 /usr/libexec/wsl-pro-service
+systemd+     165  0.0  0.1  21460 12800 ?        Ss   05:45   0:00 /usr/lib/systemd/systemd-resolved
+root           1  0.3  0.1  21684 12288 ?        Ss   05:45   0:00 /sbin/init
+ricky        250  0.0  0.1  20364 10752 ?        Ss   05:45   0:00 /usr/lib/systemd/systemd --user
+root         195  0.0  0.1  18016  8064 ?        Ss   05:45   0:00 /usr/lib/systemd/systemd-logind
+systemd+     173  0.0  0.0  91028  7552 ?        Ssl  05:45   0:00 /usr/lib/systemd/systemd-timesyncd
+root          92  0.1  0.0  25144  6272 ?        Ss   05:45   0:00 /usr/lib/systemd/systemd-udevd
+syslog       217  0.0  0.0 222508  5504 ?        Ssl  05:45   0:00 /usr/sbin/rsyslogd -n -iNONE
+ricky        375  0.0  0.0   6184  5120 pts/0    Ss   05:45   0:00 -bash
+message+     183  0.0  0.0   9524  4864 ?        Ss   05:45   0:00 @dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation --syslog-only
+ricky        457  0.0  0.0   6072  4864 pts/1    S+   05:45   0:00 -bash
+root         376  0.0  0.0   6696  4352 pts/1    Ss   05:45   0:00 /bin/login -f
+ricky        609  0.0  0.0   8284  4096 pts/0    R+   05:49   0:00 ps aux --sort=-%mem
+ricky        493  0.0  0.0   9296  3712 pts/0    S    05:45   0:00 socat TCP-LISTEN:11434,fork TCP:172.29.176.1:11434
+ricky        254  0.0  0.0  21152  3516 ?        S    05:45   0:00 (sd-pam)
+root         592  0.0  0.0  25148  3480 ?        S    05:48   0:00 (udev-worker)
+root         593  0.0  0.0  25148  3480 ?        S    05:48   0:00 (udev-worker)
+ricky        600  0.0  0.0   4756  3328 pts/0    S+   05:49   0:00 /bin/bash ./main_script.sh
+root         182  0.0  0.0   4236  2432 ?        Ss   05:45   0:00 /usr/sbin/cron -f -P
+root         206  0.0  0.0   3160  1920 hvc0     Ss+  05:45   0:00 /sbin/agetty -o -p -- \u --noclear --keep-baud - 115200,38400,9600 vt220
+root           2  0.0  0.0   3072  1792 ?        Sl   05:45   0:00 /init
+root           9  0.0  0.0   3072  1792 ?        Sl   05:45   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root         221  0.0  0.0   3116  1792 tty1     Ss+  05:45   0:00 /sbin/agetty -o -p -- \u --noclear - linux
+ricky        603  0.0  0.0   2804  1664 pts/0    S+   05:49   0:00 sh monitor_cpu_memory.sh
+root         374  0.0  0.0   3116  1028 ?        S    05:45   0:00 /init
+root         373  0.0  0.0   3100   896 ?        Ss   05:45   0:00 /init
+
+===== Disk and Network Usage =====
+Timestamp: Thu Apr  9 05:49:12 UTC 2026
+Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.7G     0  3.7G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+none            3.7G  4.0K  3.7G   1% /mnt/wsl
+drivers         307G  236G   71G  77% /usr/lib/wsl/drivers
+/dev/sdd       1007G  5.3G  951G   1% /
+none            3.7G   76K  3.7G   1% /mnt/wslg
+none            3.7G     0  3.7G   0% /usr/lib/wsl/lib
+rootfs          3.7G  2.7M  3.7G   1% /init
+none            3.7G  548K  3.7G   1% /run
+none            3.7G     0  3.7G   0% /run/lock
+none            3.7G     0  3.7G   0% /run/shm
+none            3.7G   96K  3.7G   1% /mnt/wslg/versions.txt
+none            3.7G   96K  3.7G   1% /mnt/wslg/doc
+C:\             307G  236G   71G  77% /mnt/c
+D:\             147G  116G   31G  79% /mnt/d
+E:\             245G  202G   43G  83% /mnt/e
+F:\             222G   26G  197G  12% /mnt/f
+tmpfs           757M   20K  756M   1% /run/user/1000
+
+Network Statistics:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+    RX:  bytes packets errors dropped  missed   mcast           
+          8873      55      0       0       0       0 
+    TX:  bytes packets errors dropped carrier collsns           
+          8873      55      0       0       0       0 
+2: eth0: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1280 qdisc mq state UP mode DEFAULT group default qlen 1000
+    link/ether 00:15:5d:61:39:df brd ff:ff:ff:ff:ff:ff
+    RX:  bytes packets errors dropped  missed   mcast           
+        574961    1228      0       0       0      93 
+    TX:  bytes packets errors dropped carrier collsns           
+        131418     919      0       0       0       0 
+
+===== Process and User Info =====
+Timestamp: Thu Apr  9 05:49:12 UTC 2026
+Currently Logged In Users:
+ricky    pts/1        2026-04-09 05:45
+
+Running Processes Count:
+31
+
